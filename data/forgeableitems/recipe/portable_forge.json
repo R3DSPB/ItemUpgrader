@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:crafting_shaped",
-  "pattern": ["IFI", " F ", " I "],
-  "key": {
-    "I": "minecraft:iron_ingot",
-    "F": "forgeableitems:forge_core"
-  },
-  "result": { "id": "forgeableitems:portable_forge", "count": 1 }
-}
