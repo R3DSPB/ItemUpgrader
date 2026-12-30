@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="${mod_license}"
+issueTrackerURL=""
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+description="""Améliore tous les objets et blocs avec un marteau, des pouvoirs selon la rareté et une progression à l'expérience."""
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.1.5-beta,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[26.4.1,26.5)"
+ordering="NONE"
+side="BOTH"
+
+[[mixins]]
+config="forgeableitems.mixins.json"

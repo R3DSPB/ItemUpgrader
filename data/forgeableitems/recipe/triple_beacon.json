@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GSG",
+    "OOO"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "S": "forgeableitems:triple_nether_star",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "forgeableitems:triple_beacon",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "forgeableitems_triple": 1
+      }
+    }
+  }
+}

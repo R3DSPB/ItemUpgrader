@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "forgeableitems:block/dirt_netherite_top",
+    "side": "forgeableitems:block/dirt_netherite_side",
+    "bottom": "minecraft:block/dirt"
+  }
+}

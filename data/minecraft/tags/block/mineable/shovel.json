@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "forgeableitems:dirt_taiga",
+    "forgeableitems:dirt_autumn",
+    "forgeableitems:dirt_iron",
+    "forgeableitems:dirt_gold",
+    "forgeableitems:dirt_diamond",
+    "forgeableitems:dirt_netherite"
+  ]
+}

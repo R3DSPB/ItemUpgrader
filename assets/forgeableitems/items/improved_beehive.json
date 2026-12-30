@@ -1,0 +1,1 @@
+{"model":{"fallback":{"model":"forgeableitems:block/improved/beehive_1","type":"minecraft:model"},"property":"minecraft:block_state","type":"minecraft:select","cases":[{"model":{"model":"forgeableitems:block/improved/beehive","type":"minecraft:model"},"when":"5"}],"block_state_property":"honey_level"}}

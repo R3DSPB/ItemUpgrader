@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" N ", "NDN", " N "],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "D": "minecraft:nether_star"
+  },
+  "result": { "id": "forgeableitems:forge_core", "count": 1 }
+}

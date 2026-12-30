@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.example.forgeableitems.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BlockItemMixin",
+    "ConsumableMixin",
+    "BeaconBlockEntityMixin",
+    "FurnaceBlockEntityMixin",
+    "NetherPortalBlockMixin",
+    "PiglinAiMixin",
+    "PlayerMixin",
+    "ProjectileMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "ScreenMixin"
+  ]
+}

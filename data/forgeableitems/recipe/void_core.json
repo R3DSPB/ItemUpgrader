@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ONO", "NFD", "ONO"],
+  "key": {
+    "O": "minecraft:obsidian",
+    "N": "minecraft:netherite_ingot",
+    "F": "forgeableitems:forge_core",
+    "D": "minecraft:dragon_egg"
+  },
+  "result": { "id": "forgeableitems:void_core", "count": 1 }
+}
